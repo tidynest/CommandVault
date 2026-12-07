@@ -34,6 +34,9 @@ ignore = [
     { id = "RUSTSEC-2026-0370", reason = "zvariant unmaintained, merged into zbus 6; transitive via zbus 5 under mundy and iced_winit" },
     { id = "RUSTSEC-2026-0371", reason = "zbus_names unmaintained, merged into zbus 6; transitive via zbus 5 under mundy and iced_winit" },
     { id = "RUSTSEC-2026-0372", reason = "zvariant_derive unmaintained, merged into zbus 6; transitive via zbus 5 under mundy and iced_winit" },
+    # An "unmaintained" notice with no fixed release. chrono is a direct
+    # dependency here, so the way out is a move to jiff or time.
+    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained, no vulnerability reported; direct dependency until the dates move to jiff or time" },
 ]
 
 [bans]
