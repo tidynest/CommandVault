@@ -96,7 +96,7 @@ Settings live in `config.json` next to the vault. The window size is written the
 cargo test
 ```
 
-Most tests drive the app through its message loop without opening a window,
+About half the tests drive the app through its message loop without opening a window,
 the rest are unit tests inside the modules, and `tests/cli.rs` runs the built
 binary with `--version`, `--help` and a bad flag.
 
