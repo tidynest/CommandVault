@@ -19,6 +19,7 @@ Versions are tagged on `main`. Dates are the day the version was cut.
 - `cargo deny check` passes again. The lockfile moves off two yanked releases, to async-executor 1.14.1 and clipboard-win 5.4.3, and `deny.toml` lists the October notices that zvariant, zvariant_derive and zbus_names are unmaintained. zbus 6 took them in, and they reach the app through iced.
 - `cargo audit` passes again. The lockfile moves to serde_json 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650, and to rustix 1.1.6 for RUSTSEC-2026-0486.
 - `deny.toml` lists the notice that chrono is unmaintained, RUSTSEC-2026-0543. It has no fixed release, and chrono is a direct dependency until the dates move to jiff or time.
+- The lockfile moves off the yanked pin-project-lite 0.2.17, to 0.2.19.
 
 ### Window and keyboard
 
